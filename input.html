@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debugged JS Functions</title>
+</head>
+<body>
+    <script>
+        function func1() {6
+            return "We are developers!";
+        }
+
+        function db_func() {
+            return "We are discussing functions in JS";
+        }
+
+        function db_func1(param1) {
+            document.write("We are discussing functions in JavaScript: ${param1}<br>");
+        }
+
+        db_func1("ASYNCHRONOUS CALLS");
+
+        function db_func2(param1) {
+            return "We are discussing functions in JavaScript: ${param1}";
+        }
+
+        let msg2 = db_func2("ASYNCHRONOUS CALLS");
+        document.write(msg2 + "<br>");
+
+        let db_func3 = () => {
+            document.write("We are using ARROW FUNCTIONS<br>");
+        }
+
+        db_func3();
+
+        let msg1 = func1();
+        document.write(msg1 + "<br>");
+
+        let msg = db_func();
+        document.write(msg + "<br>");
+    </script>
+</body>
+</html>
